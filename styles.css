@@ -1,0 +1,56 @@
+/* STEP 1 — Page + grid layout */
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+.page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.grid {
+  display: grid;
+  gap: 20px;
+}
+
+/* STEP 2 — Card size (width/height) */
+
+.card {
+  width: 320px;
+  min-height: 220px;
+  background-color: #f8f8f8;
+}
+
+/* STEP 3 — Padding (space INSIDE the card) */
+
+.card {
+  padding: 18px;
+}
+
+/* STEP 4 — Border (outline around padding) */
+
+.card {
+  border: 2px solid #ddd;
+  border-radius: 10px;
+}
+
+/* STEP 5 — Margin (space OUTSIDE the card) */
+
+#cardB {
+  margin-top: 18px;
+}
+
+/* STEP 6 — Box shadow (depth without affecting layout) */
+
+.card {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Optional: Recommended for box model practice */
+
+.card {
+  box-sizing: border-box;
+}
